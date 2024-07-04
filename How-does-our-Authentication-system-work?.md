@@ -1,0 +1,1 @@
+## How does Supabase auth work?
