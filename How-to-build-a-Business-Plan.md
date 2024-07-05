@@ -21,3 +21,4 @@ SWOT analysis
 
 ## Business Model Canvas - what is our business plan?
 * https://creately.com/guides/business-model-canvas-explained/
+<img width="902" alt="image" src="https://github.com/nepalcodes/nepalingo/assets/1817295/d58bb0d9-712b-40b2-bdb5-bdffb66cd61d">
