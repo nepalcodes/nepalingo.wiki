@@ -8,6 +8,8 @@
 ---
 
 ## Competitors - who are our competitors?
+SWOT analysis 
+![image](https://github.com/nepalcodes/nepalingo/assets/1817295/10b10618-d1bc-40ba-abd1-c58f06eb04e5)
 
 ## Customer personas - who are our users?
 
