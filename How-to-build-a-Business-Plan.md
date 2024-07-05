@@ -8,6 +8,9 @@
 ## Customers - who are we solving the problem for?
 Customer personas - who are our users?
 
+![image](https://github.com/nepalcodes/nepalingo/assets/1817295/a6022b18-6258-4309-9f65-b882d893de22)
+
+
 ---
 
 ## Competitors - who are our competitors?
