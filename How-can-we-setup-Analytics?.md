@@ -10,3 +10,5 @@ Google Analytics provides detailed insights into website traffic, user behavior,
 5. Create a GA4(Google Analytics 4) configuration tag
 > Follow the instructions in the website. It is a special type of tag used in google tag manager to initialize and configure Google Analytics 4 tracking on the website. This tag sets up necessary parameters and ensures accurate data collection.
 6. Done!!
+
+https://www.youtube.com/watch?v=UuE37-MM1ws&t=194s
