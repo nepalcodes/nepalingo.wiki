@@ -1,9 +1,8 @@
-# STREAK TABLE
-
+## STREAK TABLE
 ### Thought Process:
 This table is created with a  motive of only showing the users current streak and the highest streak he/she has achieved to the user.
 
-## QUERY
+### QUERY
 CREATE TABLE user_daily_streaks (
     id SERIAL PRIMARY KEY,
     user_id UUID NOT NULL,
@@ -17,15 +16,15 @@ CREATE TABLE user_daily_streaks (
         REFERENCES auth.users(id)
 );
 
-## IMAGE
+### IMAGE
 <img width="1171" alt="image" src="https://github.com/user-attachments/assets/41a63a0b-c355-4bc3-adef-33f27f101888">
 
 
-# FLASHCARD HISTORY FOR USER
+## FLASHCARD HISTORY FOR USER
 ### Thought Process:
 Each user will have some flashcard they have seen and some they have learned. This table stores seen words and learned words as a list of texts so that we could create targeted features with these data.
 
-## QUERY
+### QUERY
 CREATE TABLE user_flashcards (
     id SERIAL PRIMARY KEY,
     user_id UUID NOT NULL UNIQUE,
@@ -38,5 +37,5 @@ CREATE TABLE user_flashcards (
         REFERENCES  auth.users(id)
 );
 
-## IMAGE
+### IMAGE
 <img width="1171" alt="image" src="https://github.com/user-attachments/assets/6f88bbf1-bf49-4f7a-b333-527e0e2e69ac">
