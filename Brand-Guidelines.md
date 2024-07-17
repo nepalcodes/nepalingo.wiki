@@ -2,3 +2,4 @@
 ![Fonts](https://github.com/user-attachments/assets/7267e589-4c18-4b5f-af58-51325f25c672)
 ![Creature](https://github.com/user-attachments/assets/2ff3054f-1d01-467c-9d57-60212bc77745)
 ![Colors](https://github.com/user-attachments/assets/e8123a6d-5d11-4233-bf5a-f6f407bc67f2)
+![Mockup - Tablet](https://github.com/user-attachments/assets/0bca79f9-f666-4c22-b6b6-a5889b7e56c1)
