@@ -1,8 +1,7 @@
 ## Problem Statement - what is the problem we are trying to solve?
 
 ## Value Proposition - how are we planning on solving it?
-* https://www.strategyzer.com/library/ad-lib-value-proposition-template
-
+A lot of native languages are at the risk of being extinct. Since 1795, 61% of the native language across the world have already been lost and many of Nepal’s indigenous languages have also been identified as at risk. Our aim is to preserve our heritage by providing hands-on knowledge about the languages of Nepal to the new generation. We plan to start an online learning platform that will provide courses related to different indigenous languages. We will create custom dictionaries for different languages by working with linguists to be able to translate literature and articles.
 ---
 
 ## Customers - who are we solving the problem for?
