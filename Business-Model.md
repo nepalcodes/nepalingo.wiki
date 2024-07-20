@@ -40,7 +40,7 @@ Make our USP stronger: It will help us to acquire more customers.
 
 Younger generations often show less interest in learning indigenous languages, so to effectively reach our ideal customers, we will first focus on engaging the community. We plan to organize awareness programs that involve grandparents and parents, using these community events to generate interest and target younger learners through their families. Additionally, we will organize cultural events in schools to engage students directly and foster their interest in learning indigenous languages.
 
-In-game currency for 
+In-game currency for every course completion to increase user retention. The currency can be then used to purchase real life products and goodies.
 
 ## 4. Revenue Streams, Sales Channels and Marketing
  
