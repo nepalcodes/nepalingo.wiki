@@ -35,7 +35,7 @@
 
 * Prior to test
   * What do you expect to see first when you open the app?  
-  * What do you expect from Nepalingo  
+  * What do you expect from Nepalingo?
 
 * Feature Ideas
   * What type of content would be most helpful for you?  
@@ -49,6 +49,20 @@
   * What part of this app feels awkward or unintuitive to use  
   * What did you expect from nepalingo and what didn't you get?  
   * Would you recommend your friends and family to use our application? 
+  * What are the things you enjoyed and liked about nepalingo? You can be very honest.  
 
 # What are some tasks we want to observe them complete?
 * ___
+* Sign up/Login  
+* Quotes and sentences  
+* Go through the flashcards quiz  
+* Figure out navigation on home screen. Like what do they see? What do they expect when they click a certain button
+* Change language  
+* Learn to pronounce some words  
+* Increase their streak value (we can go in the database and to change last date to the previous day)  
+
+* Questions for Future features
+  * Use voice recognition to practice and get feedback on their pronunciation. 
+  * Review their previous lessons.  
+  * Give reviews/feedbacks through the app  
+  * Learn some newari/tajpuriya/maithili  words  
