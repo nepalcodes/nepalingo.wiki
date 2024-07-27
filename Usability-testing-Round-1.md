@@ -3,6 +3,7 @@
 * Someone whose family speaks an indigenous language  
 * Someone familiar with web interfaces and tech in general eg s/he must NOT be someone who can't download an app from play store  
 
+
 * Experts
   * A language instructor/teacher  
   * An expert in that particular language  
@@ -14,6 +15,7 @@
   * Student who are learning or interested in learning indigenous language  
   * Someone who doesn't already know the  language
   * Newari people who feel it's difficult to learn newari language  
+  * University students who are learning languages as part of their curriculum or for personal interest.Eg: students from TU  
 
 * Others
   * Some parents who want their children to learn such language.  
@@ -27,15 +29,18 @@
     * Do you want to learn an indigenous language, if so why?  
     * What has prevented you from learning before?
     * Have you ever tried learning a language?  
-    * What is the most difficult part of learning a language for you?  
+    * What is the most difficult part of learning a language for you? 
+    * What motivates you to learn an indigenous language?  
   * Learning Methods
     * What learning methods seem more useful for you when learning a new language?  
     * If you have learned a language, what was the most useful thing you did?  
+    * Have you tried learning an indigenous language before? If so, what methods or resources did you use?  
   * Do you believe you can learn a language through an app?  
 
 * Prior to test
   * What do you expect to see first when you open the app?  
   * What do you expect from Nepalingo?
+
 
 * Feature Ideas
   * What type of content would be most helpful for you?  
@@ -51,10 +56,12 @@
   * Would you recommend your friends and family to use our application? 
   * What are the things you enjoyed and liked about nepalingo? You can be very honest.  
 
+
 # What are some tasks we want to observe them complete?
 * ___
 * Sign up/Login  
-* Quotes and sentences  
+* Quotes and sentences
+* Easily navigate to the search bar.
 * Go through the flashcards quiz  
 * Figure out navigation on home screen. Like what do they see? What do they expect when they click a certain button
 * Change language  
